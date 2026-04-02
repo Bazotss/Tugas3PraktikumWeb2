@@ -12,9 +12,15 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('users', function (Blueprint $table) {
-            $table->id();
-            $table->string('npm')->unique();
-            $table->string('name');
+            $table->id(); 
+        
+            $table->string('npm')->unique(); 
+            $table->string('kode_jurusan');
+            $table->string('angkatan');
+            $table->string('urutan');
+        
+            $table->string('name'); 
+        
             $table->timestamps();
         });
     }

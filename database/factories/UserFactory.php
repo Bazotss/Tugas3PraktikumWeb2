@@ -24,9 +24,20 @@ class UserFactory extends Factory
      */
     public function definition()
     {
+        $faker = \Faker\Factory::create('id_ID'); 
+
+        static $urutan = 1;
+
+        $kodeJurusan = '55201';
+        $angkatan = $faker->numberBetween(21, 25);
+        $nomor = str_pad($urutan++, 3, '0', STR_PAD_LEFT);
+
         return [
-            'npm' => $this->faker->unique()->numerify('20######'),
-            'name' => $this->faker->name(),
+            'kode_jurusan' => $kodeJurusan,
+            'angkatan' => $angkatan,
+            'urutan' => $nomor,
+            'npm' => $kodeJurusan . $angkatan . $nomor,
+            'name' => $faker->name(), 
         ];
     }
 
