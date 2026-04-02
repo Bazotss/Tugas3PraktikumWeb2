@@ -25,19 +25,29 @@ class UserFactory extends Factory
     public function definition()
     {
         $faker = \Faker\Factory::create('id_ID'); 
-
+    
         static $urutan = 1;
-
+    
         $kodeJurusan = '55201';
         $angkatan = $faker->numberBetween(21, 25);
         $nomor = str_pad($urutan++, 3, '0', STR_PAD_LEFT);
-
+    
+        $firstName = $faker->firstName();
+        $lastName = $faker->lastName();
+    
         return [
-            'kode_jurusan' => $kodeJurusan,
-            'angkatan' => $angkatan,
-            'urutan' => $nomor,
             'npm' => $kodeJurusan . $angkatan . $nomor,
-            'name' => $faker->name(), 
+    
+            'username' => strtolower($firstName . $nomor),
+    
+            'first_name' => $firstName,
+            'last_name' => $lastName,
+    
+            'email' => strtolower($firstName . $nomor . '@gmail.com'),
+    
+            'email_verified_at' => now(),
+    
+            'password' => Hash::make('password'), // default password
         ];
     }
 
