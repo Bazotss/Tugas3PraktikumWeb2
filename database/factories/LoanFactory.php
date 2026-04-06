@@ -18,7 +18,7 @@ class LoanFactory extends Factory
     public function definition()
     {
         return [
-            'user_id' => \App\Models\User::inRandomOrder()->first()->id,
+            'user_npm' => \App\Models\User::inRandomOrder()->first()->npm,
             'loan_at' => $this->faker->date(),
             'return_at' => $this->faker->optional()->date(),
         ];
