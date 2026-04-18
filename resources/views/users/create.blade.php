@@ -9,38 +9,47 @@
     @csrf
 
     <div class="mb-3">
-        <label>Nama</label>
+        <label>Npm</label>
 
         <input type="text"
-               name="name"
+               name="npm"
                class="form-control">
     </div>
 
     <div class="mb-3">
-        <label>Kode Jurusan</label>
+        <label>username</label>
 
         <input type="text"
-               name="kode_jurusan"
+               name="username"
                class="form-control"
-               value="55201">
+               value="">
     </div>
 
     <div class="mb-3">
-        <label>Angkatan</label>
+        <label>First Name</label>
 
         <input type="text"
-               name="angkatan"
+               name="first_name"
                class="form-control"
-               placeholder="22">
+               placeholder="">
     </div>
 
     <div class="mb-3">
-        <label>Urutan</label>
+        <label>Last Name</label>
 
         <input type="text"
-               name="urutan"
+               name="last_name"
                class="form-control"
-               placeholder="001">
+               placeholder="">
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+
+        <input type="text"
+               name="email"
+               class="form-control"
+               placeholder="">
     </div>
 
     <button type="submit"

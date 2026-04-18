@@ -11,39 +11,39 @@
     @method('PUT')
 
     <div class="mb-3">
-        <label>Nama</label>
+        <label>Username</label>
 
         <input type="text"
-               name="name"
+               name="username"
                class="form-control"
-               value="{{ $user->name }}">
+               value="{{ $user->username }}">
     </div>
 
     <div class="mb-3">
-        <label>Kode Jurusan</label>
+        <label>First Name</label>
 
         <input type="text"
-               name="kode_jurusan"
+               name="first_name"
                class="form-control"
-               value="{{ $user->kode_jurusan }}">
+               value="{{ $user->first_name }}">
     </div>
 
     <div class="mb-3">
-        <label>Angkatan</label>
+        <label>Last Name</label>
 
         <input type="text"
-               name="angkatan"
+               name="last_name"
                class="form-control"
-               value="{{ $user->angkatan }}">
+               value="{{ $user->last_name }}">
     </div>
 
     <div class="mb-3">
-        <label>Urutan</label>
+        <label>Email</label>
 
         <input type="text"
-               name="urutan"
+               name="email"
                class="form-control"
-               value="{{ $user->urutan }}">
+               value="{{ $user->email }}">
     </div>
 
     <button type="submit"

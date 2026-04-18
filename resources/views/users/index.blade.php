@@ -15,9 +15,9 @@
         <tr>
             <th>NPM</th>
             <th>Nama</th>
-            <th>Kode Jurusan</th>
-            <th>Angkatan</th>
-            <th>Urutan</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>email</th>
             <th>Aksi</th>
         </tr>
     </thead>
@@ -28,10 +28,10 @@
 
         <tr>
             <td>{{ $user->npm }}</td>
-            <td>{{ $user->name }}</td>
-            <td>{{ $user->kode_jurusan }}</td>
-            <td>{{ $user->angkatan }}</td>
-            <td>{{ $user->urutan }}</td>
+            <td>{{ $user->username }}</td>
+            <td>{{ $user->first_name }}</td>
+            <td>{{ $user->last_name }}</td>
+            <td>{{ $user->email }}</td>
 
             <td>
 
